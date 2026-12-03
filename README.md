@@ -22,7 +22,8 @@ I'm a **Full Stack Developer from India 🇮🇳** who builds web apps end to en
 - 🤖 **Building:** Agentic AI systems and RAG applications with LangChain & LangGraph, with AI Security & Guardrails
 - 🌐 **Full Stack:** React.js · Node.js · Express.js · MongoDB · MySQL
 - ☁️ **Cloud & DevOps:** Docker · AWS (EC2, S3, ECR) · CI/CD with GitHub Actions
-- 🐍 **Also use:** Python · C++ · SQL
+- 🗄️ **Databases:** PostgreSQL · MongoDB
+- 💻 **Languages:** C++ · JavaScript · Python
 - 🧩 **Practicing:** DSA on LeetCode & GeeksforGeeks
 - 📫 **Reach me:** [keshavshama1@gmail.com](mailto:keshavshama1@gmail.com)
 
