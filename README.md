@@ -17,7 +17,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack Developer from India 🇮🇳** who builds web apps end to end and now works on **AI-powered products**: agents, RAG pipelines and LLM apps.
+I'm an **Agentic AI Developer** specializing in building intelligent agents, RAG pipelines, and LLM-powered applications, with strong **Full-Stack Development** skills to design, develop, and deploy end-to-end applications.
 
 - 🤖 **Building:** Agentic AI systems and RAG applications with LangChain & LangGraph, with AI Security & Guardrails
 - 🌐 **Full Stack:** React.js · Node.js · Express.js · MongoDB · MySQL
